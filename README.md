@@ -13,7 +13,7 @@ A hands-on PyTorch implementation of the Transformer, built one component at a t
   <img src="docs/transformer-architecture.png" alt="Original Transformer architecture, with the encoder stack on the left and the decoder stack on the right" width="560">
 </p>
 
-Architecture reference: Figure 1 from [*Attention Is All You Need*](https://arxiv.org/abs/1706.03762). The current project focuses on the encoder shown on the left.
+This project follows the Transformer architecture shown in Figure 1 of [*Attention Is All You Need*](https://arxiv.org/abs/1706.03762).
 
 ## What’s built
 
