@@ -31,6 +31,12 @@ For positional information, each stack adds vectors from its own learned absolut
 | Context windows, model dimensions, and head counts | [Encoder config](config/encoder_config.py) and [decoder config](config/decoder_config.py) |
 | Sample text and padded batch preparation | [main.py](main.py) |
 
+## What's Next
+
+- Add padding masks so attention skips padded key positions.
+- Implement the training loop with shifted targets and next-token loss.
+- Implement autoregressive generation, one token at a time.
+
 ## Run the sample
 
 From the project root, with [uv](https://docs.astral.sh/uv/) installed:
