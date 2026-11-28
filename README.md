@@ -3,9 +3,9 @@
 ![Project status: In progress](https://img.shields.io/badge/status-in%20progress-F59E0B)
 ![Built with PyTorch](https://img.shields.io/badge/built%20with-PyTorch-EE4C2C)
 
-A hands-on PyTorch implementation of the Transformer, built one component at a time to understand how token IDs turn into contextual representations.
+A hands-on PyTorch implementation of the Transformer, built one component at a time to understand how source and target token IDs turn into next-token logits.
 
-> **Work in progress.** The encoder components are implemented. The current demo prepares a padded batch from sample text. The decoder and training loop are still ahead.
+> **Work in progress.** The encoder and decoder are implemented. The sample script prepares a padded batch from sample text. The training and generation loops are pending.
 
 ## Architecture
 
@@ -20,9 +20,10 @@ This project follows the Transformer architecture shown in Figure 1 of [*Attenti
 | Component | Where to look |
 | --- | --- |
 | Simple tokenizer and vocabulary | [utils/tokenizer.py](utils/tokenizer.py) |
-| Scaled dot-product attention and multiple heads | [transformer/attention.py](transformer/attention.py) |
-| Learned token and position embeddings, residual connections, LayerNorm, and feed-forward layers | [transformer/encoder.py](transformer/encoder.py) |
-| Model dimensions and head count | [config/config.py](config/config.py) |
+| Scaled dot-product attention, head concatenation, and causal masking | [transformer/attention.py](transformer/attention.py) |
+| Encoder stack with learned token and position embeddings, self-attention, and feed-forward layers | [transformer/encoder.py](transformer/encoder.py) |
+| Decoder stack with masked self-attention, encoder–decoder cross-attention, and a vocabulary projection after the final block | [transformer/decoder.py](transformer/decoder.py) |
+| Context windows, model dimensions, and head counts | [Encoder config](config/encoder_config.py) and [decoder config](config/decoder_config.py) |
 | Sample text and padded batch preparation | [main.py](main.py) |
 
 ## Run the sample
