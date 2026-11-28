@@ -6,5 +6,3 @@ q_len = 16
 k_len = 16
 
 ffn_hidden_size = 64
-
-
