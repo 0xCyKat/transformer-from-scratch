@@ -3,7 +3,7 @@ from torch import nn
 
 from config import encoder_config
 
-from .attention import MultiHeadAttention
+from .attention.attention import MultiHeadAttention
 
 
 class EncoderBlock(nn.Module):
